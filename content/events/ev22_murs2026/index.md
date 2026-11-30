@@ -22,7 +22,7 @@ address:
   country: USA
 
 summary: 4th Music Recommender Systems Workshop (MuRS 2026), co-located with RecSys 2026.
-abstract: ""
+abstract: 'Music recommendation has been a core area of interest within the recommender systems community since its early days. With the rise of music streaming platforms, algorithmic recommendations have become central to the music industry. However, critical challenges remain concerning the design, evaluation, and societal impact of music recommender systems. This fourth edition of the Music Recommender Systems Workshop (MuRS) centers on the growing influence of generative content on music recommendation. The rapid influx of AI-generated music transforms the streaming ecosystem, raising critical questions about discoverability, authenticity, and the curational role of recommender systems. The challenges and opportunities associated with AI-generated content extend beyond music and recommender systems, demanding transparent, fair, and accountable recommendation frameworks that reflect the interests of the diverse set of stakeholders.'
 
 # Talk start and end times.
 #   End time can optionally be hidden by prefixing the line with `#`.
@@ -58,3 +58,4 @@ doi: 10.1145/3773078.3831718
 ---
 
 {{< cite page="ferraro-2026-murs" view="4" >}}
+{{< cite page="ferraro-2026-murs-preface" view="4" >}}

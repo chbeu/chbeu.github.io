@@ -23,7 +23,7 @@ experience:
   - company: "BEYOND 2026: 2nd Workshop on Beyond Algorithms: A Workshop on the Interdisciplinarity of Recommender Systems"
     title: Workshop Co-Organizer
     date_start: "2026-10-02"
-    #date_end: "2026-10-02"
+    date_end: "2026-10-02"
     description: >-
       co-located with [20th ACM Conference on Recommender Systems (RecSys 2026)](https://recsys.acm.org/recsys256/)<br><br>
       with Eva Zangerle and Alan Said
@@ -32,10 +32,11 @@ experience:
     title: Workshop Co-Organizer
     company_logo: murs
     date_start: "2026-09-28"
-    #date_end: "2026-09-28"
+    date_end: "2026-09-28"
     description: >-
       co-located with [20th ACM Conference on Recommender Systems (RecSys 2026)](https://recsys.acm.org/recsys26/)<br><br>
-      with Andrés Ferraro, Lorenzo Porcaro, and Marta Moscati
+      with Andrés Ferraro, Lorenzo Porcaro, and Marta Moscati<br>
+      [See proceedings](https://zenodo.org/communities/murs2026)
     company_url: "https://sites.google.com/view/murs-2026"
   - company: "BEYOND 2025: 1st Workshop on Beyond Algorithms: Reclaiming the Interdisciplinary Roots of Recommender Systems"
     title: Workshop Co-Organizer
