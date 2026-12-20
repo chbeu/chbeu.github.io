@@ -110,22 +110,28 @@ Robin Ungruh (TU Delft)
 *In englischer Sprache*   
 
 - 15. Dezember 2026, 17:00-18:30  
-Geister und Maschinen: Zur Literaturgeschichte der Künstlichen Intelligenz
+[Geister und Maschinen: Zur Literaturgeschichte der Künstlichen Intelligenz](https://w-k.sbg.ac.at/veranstaltung/geister-und-maschinen-zur-literaturgeschichte-der-kuenstlichen-intelligenz-thomas-ballhausen/)
 Thomas Ballhausen (Wissenschaft & Kunst, Universität Salzburg/Universität Mozarteum Salzburg)   
    <br>
 - 19. Jänner 2026, 14:00-18:00 | Kleines Studio, Universität Mozarteum, Mirabellplatz 1, 5020 Salzburg   
-***W&K-Forum – Symposium Gekommen, um zu bleiben. KI in Kunst, Forschung und Gesellschaft***   
+[***W&K-Forum – Symposium Gekommen, um zu bleiben. KI in Kunst, Forschung und Gesellschaft***](https://w-k.sbg.ac.at/veranstaltung/wk-forum-symposium-gekommen-um-zu-bleiben-ki-in-kunst-forschung-und-gesellschaft/)   
    <br>
 Vorträge mit Diskussion + Paneldiskussion:   
-[Clemens Appl](https://www.donau-uni.ac.at/de/universitaet/organisation/mitarbeiterinnen/person/4295288780): Kreatives Schaffen und Urheberschaft im Schatten generativer KI (Universität für Weiterbildung Krems)   
-[Leoni Brand](https://www.plus.ac.at/psychologie/fachbereich/organisation/sozialpsychologie/unser-team/brand-leoni/) (Universität Salzburg): KI als Katalysator für Future Skills? Wie wir Lernen gestalten können, um junge Menschen für eine Welt im Dauerumbruch zu stärken   
-[Carlos Cancino-Chacón](https://www.jku.at/en/institute-of-computational-perception/about-us/people/carlos-eduardo-cancino-chacon/) (Universität Linz): Towards Computational Music Rehearsal Analysis: From Rach3 to Dress Rehearsal
-[Martina Mara](https://www.jku.at/lit-robopsychology-lab/ueber-uns/team/martina-mara/) (Universität Linz)   
-   <br>
-Weitere Diskutant:innen:   
-[Stefan Strauß](https://www.oeaw.ac.at/ita/strauss) (Österreichische Akademie der Wissenschaften, Wien)   
-[Andreas Lehmann Wermser](https://www.ifib.de/ueber-uns/team/detail/andreas-lehmann-wermser) (Hochschule für Musik Theater und Medien Hannover)   
+      - [Martina Mara](https://www.jku.at/lit-robopsychology-lab/ueber-uns/team/martina-mara/) (Linz Institute of Technology (LIT), Universität Linz): Werkzeug, Partner, Gegenüber? Wie wir KI und uns selbst im kreativen Zusammenspiel erleben      
+      - [Clemens Appl](https://www.donau-uni.ac.at/de/universitaet/organisation/mitarbeiterinnen/person/4295288780): Kreatives Schaffen und Urheberschaft im Schatten generativer KI (Universität für Weiterbildung Krems)   
+      - [Leoni Brand](https://www.plus.ac.at/psychologie/fachbereich/organisation/sozialpsychologie/unser-team/brand-leoni/) (Universität Salzburg): KI als Katalysator für Future Skills? Wie wir Lernen gestalten können, um junge Menschen für eine Welt im Dauerumbruch zu stärken   
+      - [Carlos Cancino-Chacón](https://www.jku.at/en/institute-of-computational-perception/about-us/people/carlos-eduardo-cancino-chacon/) (Universität Linz): Towards Computational Music Rehearsal Analysis: From Rach3 to Dress Rehearsal   
+<br>
 
+      Weitere Diskutant:innen:   
+      - [Stefan Strauß](https://www.oeaw.ac.at/ita/strauss) (Österreichische Akademie der Wissenschaften, Wien)   
+      - [Andreas Lehmann Wermser](https://www.ifib.de/ueber-uns/team/detail/andreas-lehmann-wermser) (Hochschule für Musik Theater und Medien Hannover)   
+<br>
+
+      Moderation:   
+      - Christine Bauer (Professorin für Interactive Intelligent Systems am Fachbereich Artificial Intelligence and Human Interfaces (AIHI), Leiterin PB InterMediation | Universität Salzburg)   
+      - Roland Kwitt (Professor für Maschinelles Lernen am Fachbereich Artificial Intelligence and Human Interfaces (AIHI) | Universität Salzburg)   
+      - Martin Losert (Instrumentalpädagoge, Leiter Department Musikpädagogik, Leiter PB InterMediation | Universität Mozarteum Salzburg)   
  
 
 #### Idee, Konzeption und Organisation
