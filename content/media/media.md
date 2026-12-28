@@ -24,5 +24,5 @@ design:
   columns: '2'
 ---
 
-*Below, I list a selection of press articles and media appearances about me or my work.*
+*Below, I provide a comprehensive (but not exhaustive) list press articles and media appearances about me or my work.*
 <br><br>

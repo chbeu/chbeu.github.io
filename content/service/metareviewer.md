@@ -30,9 +30,9 @@ design:
 ---
 
 ECIR 2027  
+<mark>SIGIR</mark> 2027, 2026, 2025, 2024, 2023  
 <mark>IUI</mark> 2026  
 UMAP 2026, 2025  
-<mark>SIGIR</mark> 2026, 2025, 2024, 2023  
 <mark>RecSys</mark> 2026, 2025, 2024, 2023  
 <mark>ISMIR</mark> 2026, 2023, 2021, 2020  
 CIKM 2024, 2023  
